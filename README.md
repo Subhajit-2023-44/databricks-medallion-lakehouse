@@ -474,4 +474,4 @@ LIMIT 10;
 
 ## Author
 
-**Subhajit Patra** · [LinkedIn](https://www.linkedin.com/in/subhajit-patra-4757a0293/) · [GitHub](https://github.com/Subhajit-2023-44)
+**Subhajit Patra** · [LinkedIn](https://www.linkedin.com/in/subhajitpatra-de/) · [GitHub](https://github.com/Subhajit-2023-44)
